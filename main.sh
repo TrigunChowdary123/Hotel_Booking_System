@@ -4,7 +4,7 @@
 source modules/room_management.sh
 source modules/customer_management.sh
 source modules/booking_management.sh
-source modules/billings.sh
+source modules/billing.sh
 source modules/reports.sh
 
 # Main menu
