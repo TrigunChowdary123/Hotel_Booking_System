@@ -1,3 +1,8 @@
-C002|Ananya Rao|9876543211|ananya@gmail.com
-
-C003|Rahul|9490464512|rahul@gmail.com
+C001|Rahul Sharma|9876543210|rahul@gmail.com
+C002|Ananya Reddy|9876543211|ananya@gmail.com
+C003|Arjun Kumar|9876543212|arjun@gmail.com
+C004|Priya Singh|9876543213|priya@gmail.com
+C005|Karthik Rao|9876543214|karthik@gmail.com
+C006|Sneha Patel|9876543215|sneha@gmail.com
+C007|Vikram Das|9876543216|vikram@gmail.com
+C008|Meera Nair|9876543217|meera@gmail.com

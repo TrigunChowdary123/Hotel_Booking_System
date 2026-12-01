@@ -4,7 +4,7 @@
 source modules/room_management.sh
 source modules/customer_management.sh
 source modules/booking_management.sh
-source modules/billing.sh
+source modules/checkin_checkout.sh
 source modules/reports.sh
 
 # Main menu
@@ -15,7 +15,7 @@ do
     echo "1.Room Management"
     echo "2.Customer Management"
     echo "3.Booking Management"
-    echo "4.Billing and Invoices"
+    echo "4.Checkin Checkout"
     echo "5.Reports"
     echo "6.Exit"
 
@@ -33,7 +33,7 @@ do
             booking_menu
             ;;
         4)
-            billing_menu
+            checkin_checkout_menu
             ;;
         5)
             reports_menu

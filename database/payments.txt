@@ -1,1 +1,8 @@
-B001|7500|Paid
+B001|5000|Pending
+B002|4500|Paid
+B003|3600|Paid
+B004|8400|Pending
+B005|0|Pending
+B006|2000|Paid
+B007|1800|Pending
+B008|6400|Paid

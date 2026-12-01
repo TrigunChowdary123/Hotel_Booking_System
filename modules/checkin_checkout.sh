@@ -1,3 +1,4 @@
+#!/bin/bash
 
 #!/bin/bash
 
@@ -9,11 +10,10 @@ BOOKING_DB="database/bookings.txt"
 ROOM_DB="database/rooms.txt"
 
 # ---------------------------------
-# 1.::q
-# SEARCH BOOKING
+# 1. SEARCH BOOKING
 # ---------------------------------
 
-search_booking() {
+billing_menu() {
 
     read -rp "Enter Booking ID: " id
 
@@ -119,6 +119,7 @@ check_out() {
 # ---------------------------------
 # 4. MAIN MENU
 # ---------------------------------
+
 checkin_checkout_menu() {
 
     while true

@@ -1,4 +1,10 @@
 101|AC|Available|2500
 102|Non-AC|Available|1500
-103|AC|Available|3000
+103|AC|Maintenance|3000
 104|Non-AC|Available|1800
+105|AC|Available|2800
+106|Non-AC|Available|1200
+107|AC|Available|2000
+108|Non-AC|Available|1800
+109|AC|Available|3200
+110|Non-AC|Available|1600
